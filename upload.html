@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OpenTube — загрузить</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <span class="logo-icon">📹</span>
+            <span class="logo-text">OpenTube</span>
+        </div>
+        <nav class="nav">
+            <a href="index.html" class="nav-link">Главная</a>
+            <a href="upload.html" class="nav-link active">Загрузить</a>
+        </nav>
+    </header>
+    <main class="main upload-container">
+        <div class="upload-card">
+            <h2>Загрузить видео</h2>
+            <form id="upload-form">
+                <div class="form-group">
+                    <label>Название</label>
+                    <input type="text" id="video-title" placeholder="Введите название видео" required>
+                </div>
+                <div class="form-group">
+                    <label>Файл (MP4, WebM)</label>
+                    <input type="file" id="video-file" accept="video/mp4,video/webm" required>
+                </div>
+                <button type="submit" class="btn-upload">Опубликовать</button>
+            </form>
+            <div id="upload-status" class="upload-status"></div>
+        </div>
+    </main>
+    <script src="upload.js"></script>
+</body>
+</html>
